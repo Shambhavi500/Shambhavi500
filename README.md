@@ -4,7 +4,7 @@
 
 <br><br>
 
-<a href="https://shambhavi5631-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-E0218A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://shambhaviportfolio-three.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-E0218A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/shambhavi-patil05/"><img src="https://img.shields.io/badge/LinkedIn-C71585?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:shambhavipatil5631@gmail.com"><img src="https://img.shields.io/badge/Email-FF4F9A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/Shambhavi500/Leetcode_Que"><img src="https://img.shields.io/badge/LeetCode-175%2B_solved-8B008B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode: 175+ problems solved"></a>
@@ -186,7 +186,7 @@ Right now I'm strengthening my software, AI/ML and DSA fundamentals, learning fr
 
 <div align="center">
 
-<a href="https://shambhavi5631-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-E0218A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://shambhaviportfolio-three.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-E0218A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/shambhavi-patil05/"><img src="https://img.shields.io/badge/LinkedIn-C71585?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:shambhavipatil5631@gmail.com"><img src="https://img.shields.io/badge/Email-FF4F9A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
