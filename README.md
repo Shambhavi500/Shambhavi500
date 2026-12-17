@@ -128,6 +128,8 @@ My work spans AI for agriculture, Android banking-fraud analysis, satellite remo
 |---|---|---|
 | **Winner:** 1st of 600+ teams, ₹50,000 prize | TechFiesta 2026, Agriculture domain | [KrishiSahAI](https://github.com/Shambhavi500/KrishiSahAI) |
 | **National runner-up:** ₹15 lakh government development grant, presented to senior government officials | Pune Agri International Hackathon 2026 | [KRISHI-PRABANDH](https://github.com/Shambhavi500/KRISHI-PRABANDH) |
+| **2nd place** | Pune Hacks by PW IOI Pune × Nerds Room, Nov 2026 | — |
+| **Winner** | Learn AR with Specs, Oct 2026 | — |
 
 **Also built for:** Code Cubicle 6.0 · iQOO Hackathon 2026 · AWS Agents for Humans · Meta PyTorch OpenEnv Challenge · Agentic Cinema (Devpost)
 
