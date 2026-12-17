@@ -7,7 +7,7 @@
 <a href="https://shambhaviportfolio-three.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-E0218A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/shambhavi-patil05/"><img src="https://img.shields.io/badge/LinkedIn-C71585?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:shambhavipatil5631@gmail.com"><img src="https://img.shields.io/badge/Email-FF4F9A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://github.com/Shambhavi500/Leetcode_Que"><img src="https://img.shields.io/badge/LeetCode-196_solved-8B008B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode: 196 problems solved"></a>
+<a href="https://github.com/Shambhavi500/Leetcode_Que"><img src="https://img.shields.io/badge/LeetCode-194_solved-8B008B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode: 194 problems solved"></a>
 
 </div>
 
@@ -40,7 +40,7 @@ My work spans AI for agriculture, Android banking-fraud analysis, satellite remo
   <tr>
     <td align="center" valign="top" width="25%"><h3>1st of 600+</h3>teams at TechFiesta 2026</td>
     <td align="center" valign="top" width="25%"><h3>₹15 lakh</h3>government grant, Pune Agri International Hackathon</td>
-    <td align="center" valign="top" width="25%"><h3>196</h3>LeetCode problems solved in C++ and SQL</td>
+    <td align="center" valign="top" width="25%"><h3>194</h3>LeetCode problems solved in C++ and SQL</td>
     <td align="center" valign="top" width="25%"><h3>7</h3>hackathons, from agritech to fintech</td>
   </tr>
 </table>
@@ -176,7 +176,7 @@ My work spans AI for agriculture, Android banking-fraud analysis, satellite remo
 
 ## 09 / PROBLEM SOLVING
 
-196 LeetCode problems solved, mostly arrays, math and hash tables in C++ and database problems in MySQL. Every accepted submission is pushed to [Leetcode_Que](https://github.com/Shambhavi500/Leetcode_Que) automatically and sorted by topic.
+194 LeetCode problems solved, mostly arrays, math and hash tables in C++ and database problems in MySQL. Every accepted submission is pushed to [Leetcode_Que](https://github.com/Shambhavi500/Leetcode_Que) automatically and sorted by topic.
 
 ## 10 / STATEMENT
 
